@@ -1,0 +1,1 @@
+https://kartoza.com/en/blog/running-qgis-desktop-in-a-docker-container/
